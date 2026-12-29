@@ -2110,6 +2110,60 @@ details p {
   margin-top: auto;
 }
 
+/* Keep the award photos visible when the sidebar narrows the case grid. */
+html[lang="zh-CN"] .million-award-card h3 {
+  margin: 0;
+  white-space: normal;
+}
+
+html[lang="zh-CN"] .million-award-card {
+  width: 100%;
+  min-height: 194px;
+  scroll-margin-top: 96px;
+}
+
+html[lang="zh-CN"] .award-meta {
+  justify-content: space-between;
+  gap: 4px;
+  font-size: clamp(16px, 1.2vw, 20px);
+}
+
+html[lang="zh-CN"] .award-copy {
+  padding: 15px 14px 12px;
+}
+
+@media (min-width: 981px) and (max-width: 1350px) {
+  html[lang="zh-CN"] .million-award-grid {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+}
+
+@media (min-width: 620px) and (max-width: 980px) {
+  html[lang="zh-CN"] .million-award-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 980px) {
+  html[lang="zh-CN"] .million-award-card {
+    min-height: 156px;
+  }
+
+  html[lang="zh-CN"] .award-copy {
+    padding: 10px 8px;
+  }
+
+  html[lang="zh-CN"] .award-meta {
+    font-size: clamp(13px, 3.6vw, 14px);
+  }
+}
+
+@media (max-width: 359px) {
+  html[lang="zh-CN"] .million-award-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .case-card {
   min-height: 430px;
   overflow: hidden;
