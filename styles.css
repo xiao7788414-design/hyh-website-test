@@ -6920,6 +6920,19 @@ html[lang="en"] .value-item h3 {
 
 html[lang="en"] .million-award-card {
   aspect-ratio: 3 / 4;
+  scroll-margin-top: 96px;
+}
+
+@media (min-width: 981px) and (max-width: 1280px) {
+  html[lang="en"] .million-award-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+}
+
+@media (max-width: 359px) {
+  html[lang="en"] .million-award-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 html[lang="en"] .million-award-card .award-copy {
@@ -6942,6 +6955,7 @@ html[lang="en"] .million-award-card .award-location {
 }
 
 html[lang="en"] .million-award-card h3 {
+  margin: 8px 0 6px;
   font-size: clamp(11px, .9vw, 13px);
   line-height: 1.12;
 }
